@@ -4,7 +4,7 @@
 
 我们在 ReChorus 2.0 中复现 SelfGNN，用用户的历史交互预测下一件物品。实验围绕两个问题展开。加入分时图后，SelfGNN 在什么数据集上优于 GRU4Rec 和 SASRec？如果只有图中的连边受到干扰，自增强学习（SAL）还能改善排序吗？
 
-[目录结构](#目录结构) · [代码归属](#代码归属) · [模型实现](src/models/sequential/SelfGNN.py) · [CPU 主实验](results/selfgnn_rerun/summary.csv) · [配对消融](results/selfgnn_rerun/ablation_paired.csv) · [图噪声实验](results/selfgnn_noise/noise_summary.csv) · [运行步骤](#运行步骤)
+[课程报告（PDF）](SelfGNN课程报告.pdf) · [目录结构](#目录结构) · [代码归属](#代码归属) · [模型实现](src/models/sequential/SelfGNN.py) · [CPU 主实验](results/selfgnn_rerun/summary.csv) · [配对消融](results/selfgnn_rerun/ablation_paired.csv) · [图噪声实验](results/selfgnn_noise/noise_summary.csv) · [运行步骤](#运行步骤)
 
 ## 目录结构
 
@@ -13,6 +13,7 @@
 ```text
 ReChorus/
 ├── README.md                            本组改写的项目说明
+├── SelfGNN课程报告.pdf                  课程报告全文
 ├── LICENSE                              上游 MIT 许可证
 ├── .gitignore                           本组补充本地文件忽略规则
 ├── requirements.txt                     本组维护的实验依赖清单
