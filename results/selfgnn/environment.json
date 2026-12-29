@@ -1,0 +1,25 @@
+{
+  "python": "3.14.3",
+  "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "hardware": "Apple M5, 24 GB unified memory",
+  "experiment_device": "mps",
+  "training_seeds": [
+    42,
+    2024,
+    2026
+  ],
+  "upstream_rechorus": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "upstream_selfgnn": "daee5a33a09a521ca0f3721cf8731099f66b3f20",
+  "movielens_archive_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "packages": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "tqdm": "4.70.1",
+    "PyYAML": "6.0.4",
+    "matplotlib": "3.11.2"
+  }
+}

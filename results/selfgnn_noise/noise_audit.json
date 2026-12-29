@@ -1,0 +1,17 @@
+{
+  "5": {
+    "graph_edges_added": 6094,
+    "original_graph_edges": 121892,
+    "sha256": "29fcd0eb99da05ae5801b24bf7a1cc5d4499e7aabded69e3dd27fc140adc8f33"
+  },
+  "10": {
+    "graph_edges_added": 12189,
+    "original_graph_edges": 121892,
+    "sha256": "2de0f4e17080fb90247546531c11697ce2bff0ce1ef2697e86043b6ab6244958"
+  },
+  "20": {
+    "graph_edges_added": 24378,
+    "original_graph_edges": 121892,
+    "sha256": "011cb2fc84f096f721aade050ab92c2dab2a12fe189a98b507edd0d7068916cd"
+  }
+}

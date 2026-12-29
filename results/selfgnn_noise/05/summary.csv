@@ -1,0 +1,3 @@
+dataset,model,n,HR@10_mean,HR@10_sd,NDCG@10_mean,NDCG@10_sd,HR@20_mean,HR@20_sd,NDCG@20_mean,NDCG@20_sd,wall_seconds_mean,wall_seconds_sd
+Grocery_and_Gourmet_Food,SelfGNN,3,0.438867,0.008698,0.259067,0.006987,0.564067,0.007778,0.290567,0.00603,32.236667,1.864439
+Grocery_and_Gourmet_Food,SelfGNN-noSAL,3,0.4357,0.004194,0.256967,0.002902,0.561533,0.00414,0.2887,0.001929,31.276667,4.249074

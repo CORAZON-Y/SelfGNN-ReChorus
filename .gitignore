@@ -1,0 +1,22 @@
+.ipynb_checkpoints/
+*.xlsx
+.idea/
+__pycache__/
+.DS_Store
+*.pyc
+figure/
+doc/
+model/
+search.py
+*.pkl
+.vscode/
+data/selfgnn_prepared/
+results/selfgnn/runs/
+results/selfgnn_noise/*/runs/
+results/selfgnn_rerun/runs/
+results/selfgnn_noise_rerun/*/runs/
+
+# Local setup and README reproduction outputs
+/.venv/
+/ml-1m.zip
+/local_runs/

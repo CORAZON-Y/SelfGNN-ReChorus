@@ -1,0 +1,66 @@
+{
+  "Grocery_and_Gourmet_Food": {
+    "users": 14681,
+    "items": 8713,
+    "interactions": 151254,
+    "negative_count": 99,
+    "splits": {
+      "train": {
+        "rows": 121892,
+        "users": 14681,
+        "items": 8687,
+        "time_min": 965779200,
+        "time_max": 1405987200,
+        "sha256": "907de6893d91c82d671962783f2a234a1141e69cd7ab9247d60f75cc11d82f7f"
+      },
+      "dev": {
+        "rows": 14681,
+        "users": 14681,
+        "items": 5443,
+        "time_min": 1149206400,
+        "time_max": 1406073600,
+        "sha256": "5003fb2d6239873fb8771c98d68578be49ef4880965ef02ca85a0113659a9d9e"
+      },
+      "test": {
+        "rows": 14681,
+        "users": 14681,
+        "items": 5230,
+        "time_min": 1149206400,
+        "time_max": 1406073600,
+        "sha256": "89ec1cd7ca5748418b952f99d6909a75c7ee7171c4beb5c0968e279856ac3572"
+      }
+    }
+  },
+  "ML_1MTOPK": {
+    "users": 6032,
+    "items": 3125,
+    "interactions": 574197,
+    "negative_count": 99,
+    "splits": {
+      "train": {
+        "rows": 568731,
+        "users": 6032,
+        "items": 3125,
+        "time_min": 956703932,
+        "time_max": 1028491275,
+        "sha256": "a16050fb363f30a6755bfbf2ad4e0d440e330f8b73ccfe6cdd3ad63696f32fa2"
+      },
+      "dev": {
+        "rows": 2589,
+        "users": 217,
+        "items": 1200,
+        "time_min": 1028505826,
+        "time_max": 1037482366,
+        "sha256": "b52dbca45e11efc8702c8a927d1bffeb858d057836ebfe77aff1ea34af339ee8"
+      },
+      "test": {
+        "rows": 2877,
+        "users": 226,
+        "items": 1260,
+        "time_min": 1037515747,
+        "time_max": 1046454590,
+        "sha256": "2023f46a6d4c8b801e045e50cecb860e9f54575120c1fe88ffe6f52d1bbaf640"
+      }
+    }
+  }
+}
